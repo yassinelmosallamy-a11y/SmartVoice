@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Voice</string>
+    <string name="accessibility_service_label">قارئ الشاشة وتعتيم العرض</string>
+    <string name="accessibility_service_description">يقرأ محتوى الشاشة بصوت واضح أثناء التحكم بالهاتف (مثل TalkBack)، مع ميزة تعتيم الشاشة بالكامل للخصوصية دون تعطيل اللمس.</string>
+    <string name="tile_curtain_label">تعتيم الشاشة</string>
+
+    <string name="status_enabled">الخدمة مفعّلة وتعمل</string>
+    <string name="status_disabled">الخدمة غير مفعّلة</string>
+    <string name="btn_open_settings">فتح إعدادات إمكانية الوصول</string>
+    <string name="switch_curtain">تفعيل تعتيم الشاشة (ستارة الخصوصية)</string>
+    <string name="label_dim_level">درجة التعتيم: %d%%</string>
+    <string name="label_speech_rate">سرعة النطق: %.1fx</string>
+    <string name="btn_test_speech">تجربة النطق الصوتي</string>
+    <string name="guide_title">طريقة الاستخدام والتحكم:</string>
+    <string name="guide_body">• يعمل التطبيق على جميع إصدارات أندرويد (من أندرويد 5.0 فأحدث).
+• فعّل الخدمة من إعدادات إمكانية الوصول.
+• المس أي عنصر على الشاشة لقراءته، واضغط مرتين لتنفيذ النقر.
+• ينطق التطبيق الأزرار والنصوص والإشعارات والتنبيهات والقوائم تلقائياً.
+• انقر بثلاثة أصابع نقرة واحدة (على أندرويد 11+) لتشغيل أو إيقاف تعتيم الشاشة.
+• يمكنك أيضاً إضافة زر "تعتيم الشاشة" في شريط الإعدادات السريعة (أندرويد 7+).</string>
+</resources>
