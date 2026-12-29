@@ -5,14 +5,14 @@ plugins {
 
 android {
     namespace = "com.talkdim.screenreader"
-    compileSdk = 37
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.talkdim.screenreader"
         minSdk = 21
-        targetSdk = 37
-        versionCode = 3
-        versionName = "2.1"
+        targetSdk = 35
+        versionCode = 4
+        versionName = "2.2"
     }
 
     buildTypes {
