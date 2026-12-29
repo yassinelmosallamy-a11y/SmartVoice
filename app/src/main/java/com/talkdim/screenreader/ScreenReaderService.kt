@@ -164,8 +164,16 @@ class ScreenReaderService : AccessibilityService(), TextToSpeech.OnInitListener 
         }
     }
 
+    @Suppress("DEPRECATION")
+    override fun onGesture(gestureId: Int): Boolean {
+        return handleGestureId(gestureId) || super.onGesture(gestureId)
+    }
+
     override fun onGesture(gestureEvent: AccessibilityGestureEvent): Boolean {
-        val id = gestureEvent.gestureId
+        return handleGestureId(gestureEvent.gestureId) || super.onGesture(gestureEvent)
+    }
+
+    private fun handleGestureId(id: Int): Boolean {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && id == GESTURE_3_FINGER_SINGLE_TAP) {
             toggleCurtain()
             return true
@@ -191,7 +199,7 @@ class ScreenReaderService : AccessibilityService(), TextToSpeech.OnInitListener 
                 speak("الإعدادات السريعة", TextToSpeech.QUEUE_FLUSH)
                 performGlobalAction(GLOBAL_ACTION_QUICK_SETTINGS)
             }
-            else -> super.onGesture(gestureEvent)
+            else -> false
         }
     }
 
