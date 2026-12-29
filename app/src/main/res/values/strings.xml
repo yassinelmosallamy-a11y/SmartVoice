@@ -14,7 +14,7 @@
     <string name="btn_test_speech">تجربة النطق الصوتي</string>
     <string name="btn_open_tts_settings">اختيار محرك الصوت (TTS / SmartVoice)</string>
     <string name="guide_title">طريقة الاستخدام والتحكم:</string>
-    <string name="guide_body">• يعمل التطبيق على جميع إصدارات أندرويد (من أندرويد 5.0 فأحدث).
+    <string name="guide_body">• يعمل التطبيق على جميع إصدارات أندرويد (من أندرويد 6.0 إلى أندرويد 17).
 • فعّل الخدمة من إعدادات إمكانية الوصول.
 • من زر "اختيار محرك الصوت" يمكنك تفعيل محرك SmartVoice (tts.smartvoice) أو أي صوت مفضل.
 • المس أي عنصر على الشاشة لقراءته، واضغط مرتين لتنفيذ النقر.
