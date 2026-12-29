@@ -165,13 +165,34 @@ class ScreenReaderService : AccessibilityService(), TextToSpeech.OnInitListener 
     }
 
     override fun onGesture(gestureEvent: AccessibilityGestureEvent): Boolean {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R &&
-            gestureEvent.gestureId == GESTURE_3_FINGER_SINGLE_TAP
-        ) {
+        val id = gestureEvent.gestureId
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && id == GESTURE_3_FINGER_SINGLE_TAP) {
             toggleCurtain()
             return true
         }
-        return super.onGesture(gestureEvent)
+        return when (id) {
+            GESTURE_SWIPE_LEFT -> {
+                speak("رجوع", TextToSpeech.QUEUE_FLUSH)
+                performGlobalAction(GLOBAL_ACTION_BACK)
+            }
+            GESTURE_SWIPE_RIGHT -> {
+                speak("الشاشة الرئيسية", TextToSpeech.QUEUE_FLUSH)
+                performGlobalAction(GLOBAL_ACTION_HOME)
+            }
+            GESTURE_SWIPE_UP -> {
+                speak("التطبيقات الأخيرة", TextToSpeech.QUEUE_FLUSH)
+                performGlobalAction(GLOBAL_ACTION_RECENTS)
+            }
+            GESTURE_SWIPE_DOWN -> {
+                speak("الإشعارات", TextToSpeech.QUEUE_FLUSH)
+                performGlobalAction(GLOBAL_ACTION_NOTIFICATIONS)
+            }
+            GESTURE_SWIPE_DOWN_AND_RIGHT -> {
+                speak("الإعدادات السريعة", TextToSpeech.QUEUE_FLUSH)
+                performGlobalAction(GLOBAL_ACTION_QUICK_SETTINGS)
+            }
+            else -> super.onGesture(gestureEvent)
+        }
     }
 
     fun toggleCurtain() {

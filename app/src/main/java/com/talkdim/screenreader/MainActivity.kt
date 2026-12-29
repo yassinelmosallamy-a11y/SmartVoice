@@ -40,6 +40,10 @@ class MainActivity : AppCompatActivity() {
         binding.btnTestSpeech.setOnClickListener {
             sendBroadcast(Intent(ScreenReaderService.ACTION_TEST_SPEECH).setPackage(packageName))
         }
+
+        binding.btnOpenTtsSettings.setOnClickListener {
+            startActivity(Intent("com.android.settings.TTS_SETTINGS"))
+        }
     }
 
     override fun onResume() {
